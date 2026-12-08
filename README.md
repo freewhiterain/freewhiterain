@@ -12,9 +12,9 @@
 
 ## 你好，我是 whiterain
 
-一个热爱折腾技术的开发者，现就读于江南大学，目前专注于 **AI Agent 工程化**、**确定性长期记忆** 与 **RAG 系统**。
+我的核心方向是 **AI Agent 开发**：构建能够拆解规划、调用工具、沉淀长期记忆、校验约束边界，并把意图可靠转化为结果的系统。
 
-偏爱把大模型的不确定性关进清晰的工程边界里——**让代码负责事实、约束与状态，让模型专注理解与推理**。
+我是 [WayPoint](https://github.com/freewhiterain/Waypoint)、[LockOffer](https://github.com/freewhiterain/lockoffer) 与 [Loom](https://github.com/freewhiterain/Loom) 的作者，持续围绕多 Agent 编排、确定性记忆与工具闭环，通过务实的工程实践把智能体做成真正能干活的软件。
 
 ## 我在折腾的方向
 
